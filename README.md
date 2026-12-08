@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:21-10-2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,73 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. I started Autodesk Fusion 360 with a fresh design, picked the 
+Top view (XZ plane), and went into Create Sketch. 
+ 
+2. Through the origin, I laid down one horizontal and one vertical 
+reference line. Along the horizontal line, I placed a point 35 mm 
+to the left and another 35 mm to the right of the centre, which 
+would locate the end holes. 
+ 
+3. At the centre, I sketched a Ø50 mm circle using the Center 
+Diameter Circle tool. Around each of the two marked points, I 
+drew an outer Ø30 mm circle (R15) and put a Ø12 mm circle 
+inside it. I then fixed all these sizes with the Sketch Dimension 
+tool.
+<img width="752" height="826" alt="image" src="https://github.com/user-attachments/assets/8e483f94-ddc0-4e20-9d6f-651d063eae73" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+4. Next, I used the Line tool to join each outer Ø30 mm circle to the 
+central Ø50 mm circle, one line along the top and one along the 
+bottom. Tangent constraints at the contact points gave smooth, 
+flowing connections.
+<img width="552" height="680" alt="image" src="https://github.com/user-attachments/assets/3348f302-f56a-46c2-8295-6f370af5101b" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. I cleaned up the sketch by trimming the leftover circle and line 
+portions, so only the outer profile remained and both Ø12 mm 
+holes stayed open. With the outline complete, I clicked Finish 
+Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+6. I opened Extrude, picked the base profile (not the two Ø12 mm 
+holes), and entered 10 mm to create the base plate.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+7. On the plate’s top face, I began a new sketch and picked the 
+central Ø50 mm circle. I finished the sketch and extruded it 18 
+mm with Join, building the cylinder and raising the overall height 
+to 28 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+8. I sketched on the top face of the cylinder and drew a Ø20 mm 
+circle at the centre with the Center Diameter Circle tool. After 
+finishing, I applied Extrude with Cut and Through All to form the 
+centre hole.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+9. On the same top face, I started one more sketch with a centred 
+Ø30 mm circle. Once finished, I ran Extrude with Cut at a depth 
+of 6 mm to form the counterbore.
+<img width="582" height="580" alt="image" src="https://github.com/user-attachments/assets/14750609-7da0-4f84-9d7a-19fe70ee5b65" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+10. Switching to the Front view (XY plane), I started a sketch and 
+drew a Ø6 mm circle on the vertical centreline, placed 12 mm 
+down from the top of the cylinder. Then I finished the sketch.
+ 
+11. I applied Extrude with Cut so the side hole travelled inward 
+and broke into the centre hole.
 
-7.Use extrude option to convert 3D model from sketch
+12. I went over all the dimensions: Ø50 mm, the Ø30 mm 
+counterbore at 6 mm deep, the Ø20 mm centre hole, two Ø12 
+mm holes, the Ø6 mm side hole, R15 mm, 70 mm between the 
+end holes, 10 mm base thickness, and 28 mm total height. After 
+that, I saved the model under the required file name.
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
-
+13. Lastly, I went to the Drawing workspace and set up an 
+ISO-standard drawing. I placed the Top, Front, Right Side, and 
+Isometric views, and added a section view of the Front view to 
+reveal the internal holes. I then applied the required dimensions, 
+checked the drawing, and saved it.
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="781" height="705" alt="image" src="https://github.com/user-attachments/assets/31344871-fad9-4fbe-b995-e7132f91d109" />
 
 ## OUTPUT:
+<img width="772" height="507" alt="image" src="https://github.com/user-attachments/assets/4f5f45af-a30a-42f1-aede-b5aab9047988" />
 
 ## RESULT:
 
